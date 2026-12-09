@@ -40,19 +40,19 @@
 
 <br>
 
-## ✨ Highlights
+## Highlights
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🎨 One theme, everywhere
+### One theme, everywhere
 Catppuccin Frappé in kitty, tmux and yazi, with a Nerd Font so every icon just shows up.
 
 </td>
 <td width="50%" valign="top">
 
-### 🐚 A shell that helps you
+### A shell that helps you
 Grey autosuggestions from your history, live syntax highlighting, fuzzy `Ctrl+R`, and `z` to jump anywhere.
 
 </td>
@@ -60,13 +60,13 @@ Grey autosuggestions from your history, live syntax highlighting, fuzzy `Ctrl+R`
 <tr>
 <td width="50%" valign="top">
 
-### 📂 A file manager in the terminal
+### A file manager in the terminal
 yazi previews images, video, PDFs, archives and rendered Markdown, with git status next to every file.
 
 </td>
 <td width="50%" valign="top">
 
-### 🪟 tmux that feels obvious
+### tmux that feels obvious
 `|` and `-` split, the mouse works, vim keys copy to your clipboard, and the bar lives on top.
 
 </td>
@@ -74,13 +74,13 @@ yazi previews images, video, PDFs, archives and rendered Markdown, with git stat
 <tr>
 <td width="50%" valign="top">
 
-### 📚 Cheatsheets built in
+### Cheatsheets built in
 Every tool comes with a one-page guide. Type `cheat` and you're never lost.
 
 </td>
 <td width="50%" valign="top">
 
-### 🛟 Safe by design
+### Safe by design
 Re-run the installer as often as you like. Anything in the way gets backed up, never deleted, and your secrets stay in `*.local` files that git ignores.
 
 </td>
@@ -91,7 +91,7 @@ Re-run the installer as often as you like. Anything in the way gets backed up, n
 
 <a id="install"></a>
 
-## 🚀 Install
+## Install
 
 > [!NOTE]
 > You need `git` and `curl`. On Linux, install `zsh` first: `sudo apt install zsh` or `sudo pacman -S zsh`.
@@ -106,7 +106,7 @@ That's it. Open a new terminal (or run `exec zsh`) and you're home.
 > **Fork it first** and clone your fork. Then `pushdf` sends your tweaks to your own copy, and `pulldf` brings them to your other machines.
 
 <details>
-<summary><b>🔍 What does <code>install.sh</code> actually do?</b></summary>
+<summary><b>What does <code>install.sh</code> actually do?</b></summary>
 <br>
 
 | Step | What happens |
@@ -126,7 +126,7 @@ Every step skips what's already done, so it's safe to run again.
 </details>
 
 <details>
-<summary><b>🧰 After installing</b></summary>
+<summary><b>After installing</b></summary>
 <br>
 
 ```bash
@@ -141,7 +141,7 @@ p10k configure                # optional: design your own prompt
 
 <a id="inside"></a>
 
-## 📦 What's inside
+## What's inside
 
 ```text
 ~/dotfiles
@@ -167,7 +167,7 @@ p10k configure                # optional: design your own prompt
 ```
 
 <details>
-<summary><b>🍺 Everything in the Brewfile</b></summary>
+<summary><b>Everything in the Brewfile</b></summary>
 <br>
 
 | Category | Packages |
@@ -184,7 +184,7 @@ p10k configure                # optional: design your own prompt
 
 <a id="cheat-codes"></a>
 
-## ⌨️ Cheat codes
+## Cheat codes
 
 The ones you'll use every day. Each tool has a full guide in [`cheatsheets/`](cheatsheets/README.md).
 
@@ -199,7 +199,7 @@ The ones you'll use every day. Each tool has a full guide in [`cheatsheets/`](ch
 | `cheat` | Open the cheatsheet index |
 
 <details>
-<summary><b>🪟 tmux</b> · prefix is <kbd>Ctrl</kbd> + <kbd>b</kbd></summary>
+<summary><b>tmux</b> · prefix is <kbd>Ctrl</kbd> + <kbd>b</kbd></summary>
 <br>
 
 | Keys | What they do |
@@ -215,7 +215,7 @@ The ones you'll use every day. Each tool has a full guide in [`cheatsheets/`](ch
 </details>
 
 <details>
-<summary><b>📂 yazi</b> · open with <code>y</code></summary>
+<summary><b>yazi</b> · open with <code>y</code></summary>
 <br>
 
 | Keys | What they do |
@@ -232,7 +232,7 @@ The ones you'll use every day. Each tool has a full guide in [`cheatsheets/`](ch
 </details>
 
 <details>
-<summary><b>🐱 kitty</b></summary>
+<summary><b>kitty</b></summary>
 <br>
 
 | Keys | What they do |
@@ -248,7 +248,7 @@ The ones you'll use every day. Each tool has a full guide in [`cheatsheets/`](ch
 </details>
 
 <details>
-<summary><b>📚 All cheatsheets</b></summary>
+<summary><b>All cheatsheets</b></summary>
 <br>
 
 [tmux](cheatsheets/tmux.md) ·
@@ -271,13 +271,13 @@ The ones you'll use every day. Each tool has a full guide in [`cheatsheets/`](ch
 
 <br>
 
-## 🔄 Sync across machines
+## Sync across machines
 
 ```mermaid
 flowchart LR
-    A["💻 laptop"] -- "pushdf" --> R[("☁️ your fork")]
-    R -- "pulldf" --> B["🖥️ desktop"]
-    B -. "post-merge hook" .-> H["🔗 relink · 🧩 yazi plugins · 🍺 Brewfile check"]
+    A["laptop"] -- "pushdf" --> R[("your fork")]
+    R -- "pulldf" --> B["desktop"]
+    B -. "post-merge hook" .-> H["relink · yazi plugins · Brewfile check"]
 ```
 
 - **`pushdf`** pulls first (with rebase, so it never overwrites another machine), warns about Homebrew packages missing from the `Brewfile`, shows the diff and asks for a commit message. Press Enter to use the date, or Ctrl+C to cancel.
@@ -289,7 +289,7 @@ flowchart LR
 
 <a id="make-it-yours"></a>
 
-## 🧩 Make it yours
+## Make it yours
 
 Anything that belongs to one machine lives in files that git ignores, so your secrets never end up in a commit:
 
@@ -300,14 +300,14 @@ Anything that belongs to one machine lives in files that git ignores, so your se
 
 | Want to change… | Do this |
 |---|---|
-| 🎨 The kitty theme | `kitten themes`. For tmux and yazi, edit the colours in `.config/tmux/tmux.conf` and `.config/yazi/theme.toml` |
-| 💬 The prompt | `p10k configure` |
-| 🔤 The font | `font_family` in `.config/kitty/kitty.conf`, plus `./scripts/install-nerd-fonts.sh` for 50+ Nerd Fonts |
-| 🐱 The ASCII cat | `.config/neofetch/cat.txt` |
-| 🎵 The fun extras | Comment out `cliamp` and `txoko` in the `Brewfile` |
+| The kitty theme | `kitten themes`. For tmux and yazi, edit the colours in `.config/tmux/tmux.conf` and `.config/yazi/theme.toml` |
+| The prompt | `p10k configure` |
+| The font | `font_family` in `.config/kitty/kitty.conf`, plus `./scripts/install-nerd-fonts.sh` for 50+ Nerd Fonts |
+| The ASCII cat | `.config/neofetch/cat.txt` |
+| The fun extras | Comment out `cliamp` and `txoko` in the `Brewfile` |
 
 <details>
-<summary><b>🎨 The palette</b></summary>
+<summary><b>The palette</b></summary>
 <br>
 
 | | Name | Hex | Used for |
@@ -324,7 +324,7 @@ Anything that belongs to one machine lives in files that git ignores, so your se
 
 <br>
 
-## 💭 FAQ
+## FAQ
 
 <details>
 <summary><b>Will this overwrite my current config?</b></summary>
@@ -358,7 +358,7 @@ On purpose. It keeps only what differs from yazi's defaults, so it doesn't break
 
 <br>
 
-## 💜 Credits
+## Credits
 
 Standing on the shoulders of
 [Catppuccin](https://github.com/catppuccin) ·
