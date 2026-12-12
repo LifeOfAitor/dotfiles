@@ -1,6 +1,6 @@
 # yazi
 
-A file manager in the terminal, with previews for images, video, PDFs and archives (handled by `ffmpeg`, `imagemagick`, `poppler`, `sevenzip`... from the Brewfile). Three columns: parent folder, current folder and preview.
+A file manager in the terminal, with previews for images, PDFs, archives and Markdown. For video, `brew install ffmpeg`; for HEIC, JPEG XL and fonts, `brew install imagemagick`. Three columns: parent folder, current folder and preview.
 
 **Open it with `y`** (not `yazi`): it's a function in `.zshrc` that, when you quit with `q`, leaves your shell in the folder you were in inside yazi. `Q` quits without changing folder.
 

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520" role="img" aria-label="Terminal preview: kitty with tmux, neofetch and the zsh prompt">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520" role="img" aria-label="Terminal preview: kitty with tmux, fastfetch and the zsh prompt">
   <defs>
     <filter id="shadow" x="-5%" y="-5%" width="110%" height="115%">
       <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#000" flood-opacity="0.35"/>
@@ -11,6 +11,8 @@
     .tx { fill: #c6d0f5; } .sub { fill: #a5adce; } .ov { fill: #737994; }
     .bl { fill: #8caaee; } .mv { fill: #ca9ee6; } .pk { fill: #f4b8e4; } .gr { fill: #a6d189; }
     .ye { fill: #e5c890; } .pe { fill: #ef9f76; } .sk { fill: #99d1db; } .te { fill: #81c8be; }
+    .c1 { fill: #d7875f; } .c2 { fill: #af875f; } .c3 { fill: #afd787; }
+    .c4 { fill: #87d787; } .c5 { fill: #5f875f; } .c6 { fill: #8787af; }
     .dk { fill: #303446; } .b { font-weight: 700; }
   </style>
 
@@ -37,26 +39,32 @@
     <text x="866" y="64" text-anchor="end" class="m s sub">21/11 09:41</text>
     <line x1="20" y1="72.5" x2="880" y2="72.5" stroke="#414559"/>
 
-    <!-- neofetch cat -->
-    <text xml:space="preserve" class="m b pk" x="72" y="144">      /\_____/\</text>
-    <text xml:space="preserve" class="m b pk" x="72" y="166">     /  <tspan class="sk">o   o</tspan>  \</text>
-    <text xml:space="preserve" class="m b pk" x="72" y="188">    ( ==  <tspan class="ye">^</tspan>  == )</text>
-    <text xml:space="preserve" class="m b pk" x="72" y="210">     )         (</text>
-    <text xml:space="preserve" class="m b mv" x="72" y="232">    (           )</text>
-    <text xml:space="preserve" class="m b mv" x="72" y="254">   ( (  )   (  ) )</text>
-    <text xml:space="preserve" class="m b mv" x="72" y="276">  (__(__)___(__)__)<tspan class="gr">~~</tspan></text>
+    <!-- fastfetch bonsai -->
+    <text xml:space="preserve" class="m b" x="76" y="112">               <tspan class="c5">&amp;   </tspan><tspan class="c4">&amp;</tspan></text>
+    <text xml:space="preserve" class="m b" x="76" y="131">          <tspan class="c3">#   </tspan><tspan class="c4">%</tspan><tspan class="c2">/</tspan><tspan class="c3">%</tspan><tspan class="c5">&amp; </tspan><tspan class="c2">\</tspan><tspan class="c4">@</tspan></text>
+    <text xml:space="preserve" class="m b" x="76" y="150">          <tspan class="c2">|_</tspan><tspan class="c3">%#&amp;</tspan><tspan class="c5">*   </tspan><tspan class="c2">/_</tspan></text>
+    <text xml:space="preserve" class="m b" x="76" y="169">         <tspan class="c4">%</tspan><tspan class="c2">||</tspan><tspan class="c4">&amp;</tspan><tspan class="c3">&amp;#</tspan><tspan class="c2">_</tspan><tspan class="c4">%</tspan><tspan class="c3">&amp;</tspan><tspan class="c2">/</tspan></text>
+    <text xml:space="preserve" class="m b" x="76" y="188">          <tspan class="c2">\||/ </tspan><tspan class="c5">&amp;</tspan><tspan class="c3">@</tspan><tspan class="c1">/</tspan><tspan class="c3">&amp;</tspan></text>
+    <text xml:space="preserve" class="m b" x="76" y="207"> <tspan class="c5">@ </tspan><tspan class="c4">&amp;&amp;&amp;     </tspan><tspan class="c1">\</tspan><tspan class="c3">&amp;</tspan><tspan class="c1">/___</tspan></text>
+    <text xml:space="preserve" class="m b" x="76" y="226"><tspan class="c4">&amp;</tspan><tspan class="c3">%#</tspan><tspan class="c1">~</tspan><tspan class="c2">_</tspan><tspan class="c1">~</tspan><tspan class="c2">_</tspan><tspan class="c1">\   </tspan><tspan class="c5">,</tspan><tspan class="c1">|</tspan></text>
+    <text xml:space="preserve" class="m b" x="76" y="245"> <tspan class="c5">@</tspan><tspan class="c3">#&amp;</tspan><tspan class="c4">&amp;   </tspan><tspan class="c2">__</tspan><tspan class="c1">\ /</tspan></text>
+    <text xml:space="preserve" class="m b" x="76" y="264">           <tspan class="c1">|</tspan><tspan class="c2">|</tspan></text>
+    <text xml:space="preserve" class="m b" x="76" y="283">           <tspan class="c1">|</tspan><tspan class="c2">|</tspan></text>
+    <text xml:space="preserve" class="m b" x="76" y="302">           <tspan class="c1">|</tspan><tspan class="c2">|</tspan></text>
+    <text xml:space="preserve" class="m b" x="76" y="321">   <tspan class="c6">\__</tspan><tspan class="c2">.~</tspan><tspan class="c6">__</tspan><tspan class="c2">.</tspan><tspan class="c6">_____</tspan><tspan class="c2">~</tspan><tspan class="c6">/</tspan></text>
+    <text xml:space="preserve" class="m b" x="76" y="340">    <tspan class="c6">\___________/</tspan></text>
 
-    <!-- neofetch info -->
-    <text xml:space="preserve" class="m" x="360" y="112"><tspan class="pk b">you</tspan><tspan class="tx">@</tspan><tspan class="bl b">laptop</tspan></text>
-    <text xml:space="preserve" class="m" x="360" y="134"><tspan class="te">─────────────────────────────</tspan></text>
-    <text xml:space="preserve" class="m" x="360" y="156"><tspan class="pk">• OS      </tspan><tspan class="tx">macOS · Linux</tspan></text>
-    <text xml:space="preserve" class="m" x="360" y="178"><tspan class="sk">• Shell   </tspan><tspan class="tx">zsh + powerlevel10k</tspan></text>
-    <text xml:space="preserve" class="m" x="360" y="200"><tspan class="ye">• Term    </tspan><tspan class="tx">kitty</tspan></text>
-    <text xml:space="preserve" class="m" x="360" y="222"><tspan class="mv">• Mux     </tspan><tspan class="tx">tmux</tspan></text>
-    <text xml:space="preserve" class="m" x="360" y="244"><tspan class="gr">• Files   </tspan><tspan class="tx">yazi</tspan></text>
-    <text xml:space="preserve" class="m" x="360" y="266"><tspan class="pk">• Editor  </tspan><tspan class="tx">neovim</tspan></text>
-    <text xml:space="preserve" class="m" x="360" y="288"><tspan class="sk">• Theme   </tspan><tspan class="tx">Catppuccin Frappé</tspan></text>
-    <text xml:space="preserve" class="m" x="360" y="310"><tspan class="te">─────────────────────────────</tspan></text>
+    <!-- fastfetch info -->
+    <text xml:space="preserve" class="m" x="360" y="112"><tspan class="pk b">you</tspan><tspan class="ov">@</tspan><tspan class="pk b">laptop</tspan></text>
+    <text xml:space="preserve" class="m" x="360" y="134"><tspan class="c6">─────────────────────────────</tspan></text>
+    <text xml:space="preserve" class="m" x="360" y="156"><tspan class="c1 b">• OS</tspan><tspan class="ov"> › </tspan><tspan class="tx">macOS · Linux · WSL</tspan></text>
+    <text xml:space="preserve" class="m" x="360" y="178"><tspan class="c2 b">• Shell</tspan><tspan class="ov"> › </tspan><tspan class="tx">zsh + powerlevel10k</tspan></text>
+    <text xml:space="preserve" class="m" x="360" y="200"><tspan class="c3 b">• Term</tspan><tspan class="ov"> › </tspan><tspan class="tx">kitty</tspan></text>
+    <text xml:space="preserve" class="m" x="360" y="222"><tspan class="c4 b">• Mux</tspan><tspan class="ov"> › </tspan><tspan class="tx">tmux</tspan></text>
+    <text xml:space="preserve" class="m" x="360" y="244"><tspan class="c5 b">• Files</tspan><tspan class="ov"> › </tspan><tspan class="tx">yazi</tspan></text>
+    <text xml:space="preserve" class="m" x="360" y="266"><tspan class="c1 b">• Editor</tspan><tspan class="ov"> › </tspan><tspan class="tx">neovim</tspan></text>
+    <text xml:space="preserve" class="m" x="360" y="288"><tspan class="c2 b">• Theme</tspan><tspan class="ov"> › </tspan><tspan class="tx">Catppuccin Frappé</tspan></text>
+    <text xml:space="preserve" class="m" x="360" y="310"><tspan class="c6">─────────────────────────────</tspan></text>
     <g transform="translate(360 330)">
       <rect x="0"   width="28" height="14" rx="3" fill="#e78284"/>
       <rect x="34"  width="28" height="14" rx="3" fill="#ef9f76"/>

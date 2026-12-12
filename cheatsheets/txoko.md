@@ -32,7 +32,7 @@ txoko --work                # watch it grow with your real activity
 | `txoko --scene island` | Start in another scene (`bonsai`, `island`, `arch`, `garden`) |
 | `txoko --season winter --sky night` | Force a season and night, whatever the date |
 | `txoko --pomodoro 25 --break 5` | Pomodoro: a new tree blossoms while you focus |
-| `txoko --once --work` | Print the scene once with your stats beside it, neofetch-style |
+| `txoko --once --work` | Print the scene once with your stats beside it, fastfetch-style |
 | `txoko status` | One line for tmux or your prompt: `🍂 77% · 2d` |
 | `txoko stats` | Growth, today's commits, focus, active time and streak |
 | `txoko snap -o bonsai.svg` | Save the scene as an SVG image |

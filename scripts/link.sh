@@ -23,7 +23,7 @@ LINKS=(
   ".config/tmux:.config/tmux"
   ".config/kitty:.config/kitty"
   ".config/htop:.config/htop"
-  ".config/neofetch:.config/neofetch"
+  ".config/fastfetch:.config/fastfetch"
   ".config/thefuck:.config/thefuck"
   ".config/yazi:.config/yazi"
 )

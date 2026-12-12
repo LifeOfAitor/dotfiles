@@ -8,6 +8,7 @@
 
 <a href="#install"><img src="https://img.shields.io/badge/macOS-ready-8caaee?style=for-the-badge&logo=apple&logoColor=c6d0f5&labelColor=303446" alt="macOS"></a>
 <a href="#install"><img src="https://img.shields.io/badge/Linux-ready-a6d189?style=for-the-badge&logo=linux&logoColor=c6d0f5&labelColor=303446" alt="Linux"></a>
+<a href="#install"><img src="https://img.shields.io/badge/WSL-ready-81c8be?style=for-the-badge&labelColor=303446" alt="WSL"></a>
 <a href="https://github.com/catppuccin/catppuccin"><img src="https://img.shields.io/badge/Catppuccin-Frapp%C3%A9-ca9ee6?style=for-the-badge&labelColor=303446" alt="Catppuccin Frappé"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-f4b8e4?style=for-the-badge&labelColor=303446" alt="MIT license"></a>
 
@@ -25,7 +26,7 @@
 
 <br>
 
-<img src="assets/terminal.svg" alt="kitty running tmux, neofetch with an ASCII cat, and the Powerlevel10k prompt" width="100%">
+<img src="assets/terminal.svg" alt="kitty running tmux, fastfetch with an ASCII bonsai, and the Powerlevel10k prompt" width="100%">
 
 <br>
 <br>
@@ -61,7 +62,7 @@ Grey autosuggestions from your history, live syntax highlighting, fuzzy `Ctrl+R`
 <td width="50%" valign="top">
 
 ### A file manager in the terminal
-yazi previews images, video, PDFs, archives and rendered Markdown, with git status next to every file.
+yazi previews images, PDFs, archives and rendered Markdown, with git status next to every file. Video is one `brew install ffmpeg` away.
 
 </td>
 <td width="50%" valign="top">
@@ -94,13 +95,16 @@ Re-run the installer as often as you like. Anything in the way gets backed up, n
 ## Install
 
 > [!NOTE]
-> You need `git` and `curl`. On Linux, install `zsh` first: `sudo apt install zsh` or `sudo pacman -S zsh`.
+> Works on **macOS**, **Ubuntu/Debian** and **WSL**. All you need is `git` and `curl` (`sudo apt install git curl`). On other distros, the installer tells you which packages to add with your own package manager.
 
 ```bash
 git clone https://github.com/LifeOfAitor/dotfiles.git ~/dotfiles && ~/dotfiles/install.sh
 ```
 
-That's it. Open a new terminal (or run `exec zsh`) and you're home.
+That's it. Open a new terminal (or run `exec zsh`) and you're home. It asks for your password a couple of times, for `apt`, Homebrew and your default shell.
+
+> [!IMPORTANT]
+> **On WSL** there's one more step: the font and the colors live in Windows Terminal. It takes two minutes, see [`windows-terminal/`](windows-terminal/README.md).
 
 > [!TIP]
 > **Fork it first** and clone your fork. Then `pushdf` sends your tweaks to your own copy, and `pulldf` brings them to your other machines.
@@ -111,12 +115,16 @@ That's it. Open a new terminal (or run `exec zsh`) and you're home.
 
 | Step | What happens |
 |:---:|---|
-| 1 | Installs **Homebrew** if it's missing, then everything in the [`Brewfile`](Brewfile) |
-| 2 | Installs **Oh My Zsh**, **Powerlevel10k** and five zsh plugins |
-| 3 | Installs the **Nerd Fonts** the configs use (Meslo and JetBrainsMono) |
-| 4 | **Symlinks** every config into `$HOME`, backing up what was there to `~/.dotfiles-backup/<date>/` |
-| 5 | Enables the repo's **git hooks**, so each `git pull` re-applies everything |
-| 6 | Installs the **yazi** plugins and asks for your **git name and email** (saved in `~/.gitconfig.local`) |
+| 1 | On Linux and WSL, installs the basics with `apt` (`zsh`, `build-essential`, `curl`…) |
+| 2 | Installs **Homebrew** if it's missing |
+| 3 | Installs the **essentials**, only what these configs need, one by one. If one fails, it warns you and carries on |
+| 4 | Installs **kitty** (not on WSL) and builds `mdv` for yazi's Markdown preview |
+| 5 | Installs **Oh My Zsh**, **Powerlevel10k** and the zsh plugins |
+| 6 | Installs the **Nerd Fonts** the configs use, Meslo and JetBrainsMono (not on WSL) |
+| 7 | **Symlinks** every config into `$HOME`, backing up what was there to `~/.dotfiles-backup/<date>/` |
+| 8 | Enables the repo's **git hooks**, so each `git pull` re-applies everything, and installs the **yazi** plugins |
+| 9 | Asks for your **git name and email** (saved in `~/.gitconfig.local`) and makes **zsh** your default shell |
+| 10 | Sums up anything that failed and what's left to do |
 
 Every step skips what's already done, so it's safe to run again.
 
@@ -130,7 +138,6 @@ Every step skips what's already done, so it's safe to run again.
 <br>
 
 ```bash
-chsh -s "$(command -v zsh)"   # make zsh your default shell
 gh auth login                 # let git push to GitHub through the gh CLI
 p10k configure                # optional: design your own prompt
 ```
@@ -153,30 +160,40 @@ p10k configure                # optional: design your own prompt
 │   ├── kitty/             Meslo Nerd Font, blurred translucent background, powerline tabs
 │   ├── tmux/              mouse, easy splits, vi copy mode, Catppuccin status bar
 │   ├── yazi/              only what differs from the defaults, plus four plugins
-│   ├── neofetch/          an ASCII cat and a clean info layout
+│   ├── fastfetch/         system info next to an ASCII bonsai (there's a cat, too)
 │   ├── htop/              process monitor layout
 │   └── thefuck/           settings for `fuck`
-├── Brewfile               every package the configs rely on
-├── install.sh             the one command
+├── install.sh             the one command: essentials, configs and fonts
+├── Brewfile               the full list, optional extras included
 ├── scripts/
 │   ├── link.sh            symlinks with backups (and a dry-run mode)
 │   ├── update_dotfiles.sh `pushdf`
 │   └── install-nerd-fonts.sh
+├── windows-terminal/      Catppuccin theme and font steps for WSL
 ├── .githooks/             re-apply the dotfiles after every pull
 └── cheatsheets/           a one-page guide for every tool
 ```
 
 <details>
-<summary><b>Everything in the Brewfile</b></summary>
+<summary><b>Essentials and extras</b></summary>
 <br>
+
+`install.sh` installs the **essentials**:
 
 | Category | Packages |
 |---|---|
-| **Shell & terminal** | `zsh-autosuggestions` `zsh-syntax-highlighting` `eza` `bat` `fzf` `zoxide` `tmux` `thefuck` `tree` `htop` `neofetch` |
+| **Shell & terminal** | `eza` `bat` `fzf` `zoxide` `thefuck` `fastfetch` `tmux` `htop` `kitty` |
 | **Development** | `git` `gh` `neovim` `ripgrep` `fd` `jq` |
-| **yazi + previews** | `yazi` `ffmpeg` `ffmpegthumbnailer` `imagemagick` `poppler` `resvg` `sevenzip` `rust` |
+| **yazi + previews** | `yazi` `poppler` `resvg` `sevenzip` `rust` |
+
+The **extras** are up to you. They're in the [`Brewfile`](Brewfile): install one with `brew install <package>`, or everything with `brew bundle --file=~/dotfiles/Brewfile`.
+
+| Category | Packages |
+|---|---|
+| **More yazi previews** | `ffmpeg` for video · `imagemagick` for HEIC, JPEG XL and fonts |
+| **Handy** | `tree` |
 | **Just for fun** | [`cliamp`](https://github.com/bjarneo/cliamp) music in the terminal · [`txoko`](https://github.com/LifeOfAitor/txoko) a bonsai that grows while you work |
-| **macOS apps** | `kitty` `font-symbols-only-nerd-font` `orbstack` |
+| **macOS apps** | `font-symbols-only-nerd-font` `orbstack` |
 
 </details>
 
@@ -277,13 +294,13 @@ The ones you'll use every day. Each tool has a full guide in [`cheatsheets/`](ch
 flowchart LR
     A["laptop"] -- "pushdf" --> R[("your fork")]
     R -- "pulldf" --> B["desktop"]
-    B -. "post-merge hook" .-> H["relink · yazi plugins · Brewfile check"]
+    B -. "post-merge hook" .-> H["relink · yazi plugins · what changed"]
 ```
 
 - **`pushdf`** pulls first (with rebase, so it never overwrites another machine), warns about Homebrew packages missing from the `Brewfile`, shows the diff and asks for a commit message. Press Enter to use the date, or Ctrl+C to cancel.
-- **`pulldf`** pulls, then the hook re-links new configs, installs new yazi plugins, and tells you when the `Brewfile` or `.zshrc` changed.
+- **`pulldf`** pulls, then the hook re-links new configs, installs new yazi plugins, and tells you when `install.sh`, the `Brewfile` or `.zshrc` changed.
 - **New config?** Drop it in the repo and add one line to `LINKS` in [`scripts/link.sh`](scripts/link.sh).
-- **New package?** Add it to the [`Brewfile`](Brewfile), inside `if OS.mac?` if it's macOS-only.
+- **New package?** Add it to the [`Brewfile`](Brewfile), inside `if OS.mac?` if it's macOS-only. If a config needs it to work, add it to `ESSENTIALS` in [`install.sh`](install.sh) too.
 
 <br>
 
@@ -303,8 +320,8 @@ Anything that belongs to one machine lives in files that git ignores, so your se
 | The kitty theme | `kitten themes`. For tmux and yazi, edit the colours in `.config/tmux/tmux.conf` and `.config/yazi/theme.toml` |
 | The prompt | `p10k configure` |
 | The font | `font_family` in `.config/kitty/kitty.conf`, plus `./scripts/install-nerd-fonts.sh` for 50+ Nerd Fonts |
-| The ASCII cat | `.config/neofetch/cat.txt` |
-| The fun extras | Comment out `cliamp` and `txoko` in the `Brewfile` |
+| The ASCII bonsai | `.config/fastfetch/bonsai.txt`. Prefer a cat? `config.jsonc`, next to it, tells you how to switch |
+| What gets installed | `ESSENTIALS` and `CASKS`, at the top of `install.sh` |
 
 <details>
 <summary><b>The palette</b></summary>
@@ -316,7 +333,7 @@ Anything that belongs to one machine lives in files that git ignores, so your se
 | <img src="https://img.shields.io/badge/-%20-c6d0f5?style=flat-square" alt=""> | Text | `#c6d0f5` | foreground |
 | <img src="https://img.shields.io/badge/-%20-8caaee?style=flat-square" alt=""> | Blue | `#8caaee` | tmux session, active borders, paths |
 | <img src="https://img.shields.io/badge/-%20-ca9ee6?style=flat-square" alt=""> | Mauve | `#ca9ee6` | current tmux window |
-| <img src="https://img.shields.io/badge/-%20-f4b8e4?style=flat-square" alt=""> | Pink | `#f4b8e4` | the cat |
+| <img src="https://img.shields.io/badge/-%20-f4b8e4?style=flat-square" alt=""> | Pink | `#f4b8e4` | magenta in kitty and Windows Terminal |
 | <img src="https://img.shields.io/badge/-%20-a6d189?style=flat-square" alt=""> | Green | `#a6d189` | git status, the prompt |
 | <img src="https://img.shields.io/badge/-%20-e5c890?style=flat-square" alt=""> | Yellow | `#e5c890` | tmux messages |
 
@@ -341,7 +358,7 @@ It isn't included, because an editor config is personal. Bring your own in <code
 <details>
 <summary><b>The icons show up as boxes.</b></summary>
 <br>
-Your terminal isn't using a Nerd Font. In kitty this is already set up. In another terminal, pick <b>MesloLGL Nerd Font</b> in its settings.
+Your terminal isn't using a Nerd Font. In kitty this is already set up. On WSL, follow <a href="windows-terminal/README.md">these steps</a>. In another terminal, pick <b>MesloLGL Nerd Font</b> in its settings.
 </details>
 
 <details>
@@ -367,6 +384,7 @@ Standing on the shoulders of
 [kitty](https://github.com/kovidgoyal/kitty) ·
 [yazi](https://github.com/sxyazi/yazi) and [its plugins](https://github.com/yazi-rs/plugins) ·
 [mdv-previewer](https://github.com/WhoSowSee/mdv-previewer) ·
+[fastfetch](https://github.com/fastfetch-cli/fastfetch) ·
 [Nerd Fonts](https://github.com/ryanoasis/nerd-fonts)
 
 <br>

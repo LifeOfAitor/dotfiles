@@ -1,6 +1,6 @@
 # kitty
 
-The terminal. GPU-accelerated, with its own tabs and splits, inline images, and configured in `~/.config/kitty/kitty.conf` (in the repo).
+The terminal on macOS and Linux (on WSL, use [Windows Terminal](../windows-terminal/README.md)). GPU-accelerated, with its own tabs and splits, inline images, and configured in `~/.config/kitty/kitty.conf` (in the repo).
 
 In kitty, `kitty_mod` = `Ctrl+Shift` on both macOS and Linux. On macOS the usual `Cmd` shortcuts work as well.
 

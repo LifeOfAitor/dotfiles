@@ -2,9 +2,18 @@
 #   zsh configuration
 # ============================
 
-# neofetch on startup (outside tmux, before the p10k instant prompt)
-if [[ -o interactive ]] && [[ -z "$TMUX" ]] && command -v neofetch >/dev/null; then
-  neofetch
+# Homebrew first, so everything below can find its tools.
+# On macOS ~/.zprofile usually does this; on Linux and WSL nothing else does.
+if ! command -v brew >/dev/null; then
+  for b in /opt/homebrew/bin/brew /usr/local/bin/brew /home/linuxbrew/.linuxbrew/bin/brew; do
+    [[ -x "$b" ]] && { eval "$("$b" shellenv)"; break; }
+  done
+  unset b
+fi
+
+# fastfetch on startup (outside tmux, before the p10k instant prompt)
+if [[ -o interactive ]] && [[ -z "$TMUX" ]] && command -v fastfetch >/dev/null; then
+  fastfetch
 fi
 
 # Powerlevel10k instant prompt
@@ -14,13 +23,6 @@ fi
 
 # Where this repo lives (used by the aliases below)
 export DOTFILES="${DOTFILES:-$HOME/dotfiles}"
-
-# ----------------------------
-# Homebrew (Linux needs it on the PATH before anything else)
-# ----------------------------
-if [[ "$(uname -s)" == "Linux" && -x /home/linuxbrew/.linuxbrew/bin/brew ]]; then
-  eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
-fi
 
 # ----------------------------
 # Oh My Zsh
