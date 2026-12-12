@@ -1,6 +1,6 @@
 # Cheatsheets
 
-Short, practical guides for the tools in this setup. docker, cliamp and txoko are optional extras: see the `Brewfile`. Read them from the terminal with `cheat` (alias for `bat ~/dotfiles/cheatsheets/README.md`) or `bat ~/dotfiles/cheatsheets/tmux.md`.
+Short, practical guides for the tools in this setup. docker, cliamp and txoko are optional extras: see the `Brewfile`. Read them from the terminal: `cheat` opens this index and `cheat tmux` opens the tmux one. Part of the name is enough (`cheat eza`), and `Tab` completes it. Inside, `/` searches and `q` quits.
 
 Each one follows the same shape: what it is, how to start, a table of keys and commands, and a real example.
 

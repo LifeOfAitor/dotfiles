@@ -85,7 +85,34 @@ alias ohmyzsh="$EDITOR ~/.oh-my-zsh"
 alias q="exit"
 alias pushdf="$DOTFILES/scripts/update_dotfiles.sh"
 alias pulldf="git -C $DOTFILES pull"
-alias cheat="bat $DOTFILES/cheatsheets/README.md"
+
+# Cheatsheets, shown with mdv (what yazi uses to preview Markdown):
+#   cheat          the index
+#   cheat kitty    kitty's; part of the name is enough (cheat eza), and Tab works
+# q to quit, / to search
+function cheat() {
+  local dir="$DOTFILES/cheatsheets" name="${${1:-README}%.md}"
+  local -a found
+  found=("$dir/$name.md"(N))
+  (( $#found )) || found=("$dir/"*"$name"*.md(N))
+  if (( $#found != 1 )); then
+    (( $#found )) && echo "Which one?" || { echo "No cheatsheet matches \"$name\". These are the ones:"; found=("$dir"/*.md(N)); }
+    print -c -- ${found:t:r}
+    return 1
+  fi
+  if command -v mdv >/dev/null; then
+    local -a pager
+    [[ -t 1 ]] && pager=(--pager='less -R')
+    mdv --no-config --theme catppuccin --cols $(( COLUMNS > 110 ? 110 : COLUMNS )) --wrap word \
+      --link-style fclickable --heading-layout level --smart-indent --table-smart-indent --table-borders \
+      --list-style 'type:nerd-font;size:small' --code-block-style 'pretty:show-name;show-icon' \
+      --checkbox-style square $pager "$found[1]"
+  else
+    bat "$found[1]"
+  fi
+}
+_cheat() { compadd -- "$DOTFILES"/cheatsheets/*.md(N:t:r) }
+(( $+functions[compdef] )) && compdef _cheat cheat
 
 # ----------------------------
 # Machine-specific settings (not in the repo)

@@ -11,7 +11,7 @@ zsh with Oh My Zsh and the Powerlevel10k prompt. Plugins: `git`, `zsh-autosugges
 | `z` / `zi` | Jump to a folder with zoxide |
 | `pushdf` | Push your dotfiles (pulls first, warns about new packages, asks for a message) |
 | `pulldf` | Pull your dotfiles from another machine |
-| `cheat` | Open the cheatsheet index |
+| `cheat` / `cheat kitty` | Open the cheatsheet index / the kitty one (with `mdv`, like yazi) |
 | `zshconfig` / `ohmyzsh` | Edit `.zshrc` / Oh My Zsh in nvim |
 | `q` | `exit` |
 | `fuck` | Fix the last command (thefuck) |

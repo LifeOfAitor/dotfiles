@@ -213,7 +213,7 @@ The ones you'll use every day. Each tool has a full guide in [`cheatsheets/`](ch
 | `z proj` · `zi` | Jump to a folder you've visited before |
 | `y` | Open yazi; quit, and your shell stays where you were |
 | `fuck` | Fix the command you just mistyped |
-| `cheat` | Open the cheatsheet index |
+| `cheat` · `cheat tmux` | Open the cheatsheet index · a tool's cheatsheet |
 
 <details>
 <summary><b>tmux</b> · prefix is <kbd>Ctrl</kbd> + <kbd>b</kbd></summary>
