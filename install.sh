@@ -24,7 +24,7 @@ ESSENTIALS=(
   # tools (.gitconfig, tmux, htop)
   git gh tmux htop jq
   # editor and search
-  neovim ripgrep fd
+  micro ripgrep fd
   # yazi, its light previews (PDF, archives, SVG) and rust to build mdv
   yazi poppler sevenzip resvg rust
 )

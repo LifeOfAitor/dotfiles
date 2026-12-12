@@ -18,7 +18,7 @@ wrap       = "yes"
 max_width  = 1200
 max_height = 1800
 
-# Enter (or `o`) opens text and code in nvim ($EDITOR); `O` to pick another app.
+# Enter (or `o`) opens text and code in micro ($EDITOR); `O` to pick another app.
 # yazi already does this for text/*, but this also covers JSON, empty files
 # and anything macOS doesn't recognise as text.
 [[open.prepend_rules]]

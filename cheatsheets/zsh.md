@@ -12,7 +12,7 @@ zsh with Oh My Zsh and the Powerlevel10k prompt. Plugins: `git`, `zsh-autosugges
 | `pushdf` | Push your dotfiles (pulls first, warns about new packages, asks for a message) |
 | `pulldf` | Pull your dotfiles from another machine |
 | `cheat` / `cheat kitty` | Open the cheatsheet index / the kitty one (with `mdv`, like yazi) |
-| `zshconfig` / `ohmyzsh` | Edit `.zshrc` / Oh My Zsh in nvim |
+| `zshconfig` / `ohmyzsh` | Edit `.zshrc` / Oh My Zsh in micro |
 | `q` | `exit` |
 | `fuck` | Fix the last command (thefuck) |
 | `icloud` | Go to your iCloud Drive folder (macOS only) |

@@ -32,7 +32,7 @@
     <rect x="20" y="46" width="860" height="26" fill="#303446"/>
     <rect x="20" y="46" width="96" height="26" fill="#8caaee"/>
     <text x="34" y="64" class="m s dk b">dotfiles</text>
-    <text x="128" y="64" class="m s tx">1:nvim</text>
+    <text x="128" y="64" class="m s tx">1:edit</text>
     <rect x="188" y="46" width="66" height="26" fill="#ca9ee6"/>
     <text x="196" y="64" class="m s dk b">2:zsh</text>
     <text x="268" y="64" class="m s tx">3:yazi</text>
@@ -62,7 +62,7 @@
     <text xml:space="preserve" class="m" x="360" y="200"><tspan class="c3 b">• Term</tspan><tspan class="ov"> › </tspan><tspan class="tx">kitty</tspan></text>
     <text xml:space="preserve" class="m" x="360" y="222"><tspan class="c4 b">• Mux</tspan><tspan class="ov"> › </tspan><tspan class="tx">tmux</tspan></text>
     <text xml:space="preserve" class="m" x="360" y="244"><tspan class="c5 b">• Files</tspan><tspan class="ov"> › </tspan><tspan class="tx">yazi</tspan></text>
-    <text xml:space="preserve" class="m" x="360" y="266"><tspan class="c1 b">• Editor</tspan><tspan class="ov"> › </tspan><tspan class="tx">neovim</tspan></text>
+    <text xml:space="preserve" class="m" x="360" y="266"><tspan class="c1 b">• Editor</tspan><tspan class="ov"> › </tspan><tspan class="tx">micro</tspan></text>
     <text xml:space="preserve" class="m" x="360" y="288"><tspan class="c2 b">• Theme</tspan><tspan class="ov"> › </tspan><tspan class="tx">Catppuccin Frappé</tspan></text>
     <text xml:space="preserve" class="m" x="360" y="310"><tspan class="c6">─────────────────────────────</tspan></text>
     <g transform="translate(360 330)">

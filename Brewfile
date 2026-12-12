@@ -23,7 +23,8 @@ brew "fastfetch"
 # ----------------------------
 brew "git"
 brew "gh"
-brew "neovim"
+brew "micro"
+brew "neovim"        # extra: the powerful one, bring your own config
 brew "ripgrep"
 brew "fd"
 brew "jq"

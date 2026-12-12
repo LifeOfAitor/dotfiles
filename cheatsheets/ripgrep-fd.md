@@ -27,7 +27,7 @@ The modern replacements for `grep` and `find`. Much faster, and by default they 
 ```bash
 rg 'TODO|FIXME'                       # regex: one or the other
 rg -i 'alias' ~/dotfiles              # where are aliases defined
-rg -l 'catppuccin' | xargs nvim       # open every file that mentions it
+rg -l 'catppuccin' | xargs micro      # open every file that mentions it
 ```
 
 ## fd: find files

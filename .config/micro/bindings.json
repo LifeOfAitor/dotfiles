@@ -1,0 +1,4 @@
+{
+    "Ctrl-r": "command-edit:replace ",
+    "Ctrl-u": "lua:comment.comment"
+}

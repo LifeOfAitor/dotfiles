@@ -1,6 +1,6 @@
 # neovim
 
-The editor (`$EDITOR`: `zshconfig`, `git commit` and yazi's bulk rename all open it). Its config isn't in this repo, so bring your own in `~/.config/nvim` (or start from [kickstart.nvim](https://github.com/nvim-lua/kickstart.nvim)).
+The powerful editor, for when you feel like learning it. It's an optional extra (`brew install neovim`): the default here is [micro](micro.md), which is much easier. Its config isn't in this repo, so bring your own in `~/.config/nvim` or start from [kickstart.nvim](https://github.com/nvim-lua/kickstart.nvim). To make it the default, set `EDITOR='nvim'` in `~/.zshrc.local`.
 
 **The fastest way to learn the basics**: `nvim +Tutor` (about 30 minutes, interactive).
 

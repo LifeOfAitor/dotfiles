@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <b>kitty</b> · <b>zsh</b> + <b>powerlevel10k</b> · <b>tmux</b> · <b>yazi</b> · <b>fzf</b> · <b>zoxide</b> · <b>neovim</b>
+  <b>kitty</b> · <b>zsh</b> + <b>powerlevel10k</b> · <b>tmux</b> · <b>yazi</b> · <b>fzf</b> · <b>zoxide</b> · <b>micro</b>
   <br>
   <sub>one palette · one command · zero secrets</sub>
 </p>
@@ -48,7 +48,7 @@
 <td width="50%" valign="top">
 
 ### One theme, everywhere
-Catppuccin Frappé in kitty, tmux, yazi and bat, with a Nerd Font so every icon just shows up.
+Catppuccin Frappé in kitty, tmux, yazi, micro and bat, with a Nerd Font so every icon just shows up.
 
 </td>
 <td width="50%" valign="top">
@@ -160,6 +160,7 @@ p10k configure                # optional: design your own prompt
 │   ├── kitty/             frosted glass, cursor trail, rounded tabs, iTerm-style splits
 │   ├── tmux/              mouse, easy splits, vi copy mode, Catppuccin status bar
 │   ├── yazi/              only what differs from the defaults, plus four plugins
+│   ├── micro/             an easy editor, with its shortcuts always on screen
 │   ├── fastfetch/         system info next to an ASCII bonsai (there's a cat, too)
 │   ├── htop/              process monitor layout
 │   └── thefuck/           settings for `fuck`
@@ -183,7 +184,7 @@ p10k configure                # optional: design your own prompt
 | Category | Packages |
 |---|---|
 | **Shell & terminal** | `eza` `bat` `fzf` `zoxide` `thefuck` `fastfetch` `tmux` `htop` `kitty` |
-| **Development** | `git` `gh` `neovim` `ripgrep` `fd` `jq` |
+| **Development** | `git` `gh` `micro` `ripgrep` `fd` `jq` |
 | **yazi + previews** | `yazi` `poppler` `resvg` `sevenzip` `rust` |
 
 The **extras** are up to you. They're in the [`Brewfile`](Brewfile): install one with `brew install <package>`, or everything with `brew bundle --file=~/dotfiles/Brewfile`.
@@ -191,7 +192,7 @@ The **extras** are up to you. They're in the [`Brewfile`](Brewfile): install one
 | Category | Packages |
 |---|---|
 | **More yazi previews** | `ffmpeg` for video · `imagemagick` for HEIC, JPEG XL and fonts |
-| **Handy** | `tree` |
+| **Handy** | `tree` · `neovim`, if you'd rather have a modal editor |
 | **Just for fun** | [`cliamp`](https://github.com/bjarneo/cliamp) music in the terminal · [`txoko`](https://github.com/LifeOfAitor/txoko) a bonsai that grows while you work |
 | **macOS apps** | `orbstack` |
 
@@ -276,6 +277,7 @@ The ones you'll use every day. Each tool has a full guide in [`cheatsheets/`](ch
 [zoxide](cheatsheets/zoxide.md) ·
 [zsh](cheatsheets/zsh.md) ·
 [kitty](cheatsheets/kitty.md) ·
+[micro](cheatsheets/micro.md) ·
 [neovim](cheatsheets/neovim.md) ·
 [ripgrep & fd](cheatsheets/ripgrep-fd.md) ·
 [jq](cheatsheets/jq.md) ·
@@ -352,9 +354,9 @@ No. Before linking, anything already in the way is moved to <code>~/.dotfiles-ba
 </details>
 
 <details>
-<summary><b>Where's the Neovim config?</b></summary>
+<summary><b>I'd rather use Neovim</b></summary>
 <br>
-It isn't included, because an editor config is personal. Bring your own in <code>~/.config/nvim</code>, or start from <a href="https://github.com/nvim-lua/kickstart.nvim">kickstart.nvim</a>.
+Install it with <code>brew install neovim</code> and add <code>export EDITOR='nvim'</code> to <code>~/.zshrc.local</code>. Its config isn't included, because it's a personal thing: bring your own in <code>~/.config/nvim</code>, or start from <a href="https://github.com/nvim-lua/kickstart.nvim">kickstart.nvim</a>.
 </details>
 
 <details>

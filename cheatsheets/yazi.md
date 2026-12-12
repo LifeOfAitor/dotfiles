@@ -36,7 +36,7 @@ Lost? `~` or `F1` opens the help (type to filter).
 
 | Key | What it does |
 |---|---|
-| `Enter` / `o` | Open: text and code in **nvim**, everything else (images, PDFs...) in its app. Quit nvim (`:q`) to get back to yazi |
+| `Enter` / `o` | Open: text and code in **micro**, everything else (images, PDFs...) in its app. Quit micro (`Ctrl+Q`) to get back to yazi |
 | `O` | Choose what to open it with |
 
 ## Selecting
@@ -61,7 +61,7 @@ Lost? `~` or `F1` opens the help (type to filter).
 | `d` | Move to trash |
 | `D` | **Delete permanently** |
 | `a` | Create a file; end it with `/` for a folder (`notes/`) |
-| `r` | Rename (with several selected, bulk-renames in nvim) |
+| `r` | Rename (with several selected, bulk-renames in micro: edit the names, save and quit) |
 | `-` | Symlink what you copied |
 | `.` | Show / hide hidden files (shown by default here) |
 
@@ -127,7 +127,7 @@ Only what differs from the defaults is kept in the repo:
 
 | File | What it changes |
 |---|---|
-| `yazi.toml` | Text and code open in nvim with `Enter` · hidden files shown · columns `ratio = [1, 3, 4]` (the preview is the widest; default `[1, 4, 3]`) · natural sort · size next to each file · wrapped preview lines · images up to 1200×1800 |
+| `yazi.toml` | Text and code open in micro with `Enter` · hidden files shown · columns `ratio = [1, 3, 4]` (the preview is the widest; default `[1, 4, 3]`) · natural sort · size next to each file · wrapped preview lines · images up to 1200×1800 |
 | `theme.toml` | Catppuccin Frappé theme |
 | `init.lua` | Sets up the plugins (rounded borders, git, mdv theme) |
 | `keymap.toml` | `T` to maximise the preview |

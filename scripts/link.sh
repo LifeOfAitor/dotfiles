@@ -22,6 +22,7 @@ LINKS=(
   ".vimrc:.vimrc"
   ".config/tmux:.config/tmux"
   ".config/kitty:.config/kitty"
+  ".config/micro:.config/micro"
   ".config/htop:.config/htop"
   ".config/fastfetch:.config/fastfetch"
   ".config/thefuck:.config/thefuck"

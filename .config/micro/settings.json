@@ -1,0 +1,28 @@
+{
+    "colorscheme": "catppuccin-frappe-transparent",
+    "truecolor": "on",
+    "keymenu": true,
+    "diffgutter": true,
+    "hlsearch": true,
+    "mkparents": true,
+    "parsecursor": true,
+    "savecursor": true,
+    "saveundo": true,
+    "scrollbar": true,
+    "scrollbarchar": "▐",
+    "softwrap": true,
+    "wordwrap": true,
+    "tabsize": 2,
+    "tabstospaces": true,
+    "ft:go": {
+        "tabsize": 4,
+        "tabstospaces": false
+    },
+    "ft:makefile": {
+        "tabsize": 4,
+        "tabstospaces": false
+    },
+    "ft:python": {
+        "tabsize": 4
+    }
+}

@@ -1,0 +1,4 @@
+# What micro keeps per machine: history, undo, backups and plugins
+backups/
+buffers/
+plug/

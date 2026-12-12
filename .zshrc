@@ -37,7 +37,9 @@ source "$ZSH/oh-my-zsh.sh"
 # ----------------------------
 # Environment
 # ----------------------------
-export EDITOR='nvim'
+# What Enter in yazi, git commit and zshconfig open. Prefer Neovim? EDITOR='nvim'
+export EDITOR='micro'
+command -v micro >/dev/null || export EDITOR='vim'
 export BAT_THEME='Catppuccin Frappe'   # bat, and fzf's previews
 export PATH="$HOME/.local/bin:$PATH"
 
@@ -80,8 +82,8 @@ fi
 # ----------------------------
 # Aliases
 # ----------------------------
-alias zshconfig="$EDITOR ~/.zshrc"
-alias ohmyzsh="$EDITOR ~/.oh-my-zsh"
+alias zshconfig='${=EDITOR} ~/.zshrc'
+alias ohmyzsh='${=EDITOR} ~/.oh-my-zsh'
 alias q="exit"
 alias pushdf="$DOTFILES/scripts/update_dotfiles.sh"
 alias pulldf="git -C $DOTFILES pull"
@@ -103,7 +105,7 @@ function cheat() {
   if command -v mdv >/dev/null; then
     local -a pager
     [[ -t 1 ]] && pager=(--pager='less -R')
-    mdv --no-config --theme catppuccin --cols $(( COLUMNS > 110 ? 110 : COLUMNS )) --wrap word \
+    LESSCHARSET=utf-8 mdv --no-config --theme catppuccin --cols $(( COLUMNS > 110 ? 110 : COLUMNS )) --wrap word \
       --link-style fclickable --heading-layout level --smart-indent --table-smart-indent --table-borders \
       --list-style 'type:nerd-font;size:small' --code-block-style 'pretty:show-name;show-icon' \
       --checkbox-style square $pager "$found[1]"

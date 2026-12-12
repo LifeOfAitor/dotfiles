@@ -11,7 +11,7 @@ A fuzzy finder: give it a list (files, history, git branches, anything), type a 
 | `Ctrl+R` | **Search your command history**. The most useful one by far |
 | `Ctrl+T` | Pick files and paste their paths into the current line |
 | `Alt+C` | Pick a folder and `cd` into it (see the macOS note below) |
-| `command **` + `Tab` | fzf completion: `nvim **<Tab>`, `cd **<Tab>`, `kill -9 **<Tab>`, `ssh **<Tab>` |
+| `command **` + `Tab` | fzf completion: `micro **<Tab>`, `cd **<Tab>`, `kill -9 **<Tab>`, `ssh **<Tab>` |
 
 **macOS note**: `Alt+C` needs Option to act as Alt, and on many non-US keyboard layouts Option is how you type `@`, `#`, `[`... Use `cd **<Tab>` or zoxide's `z` / `zi` instead.
 
@@ -39,7 +39,7 @@ A fuzzy finder: give it a list (files, history, git branches, anything), type a 
 ## One-liners
 
 ```bash
-nvim $(fzf)                                   # open a file by picking it
+micro $(fzf)                                  # open a file by picking it
 fzf --preview 'bat --color=always {}'         # with a preview
 git switch $(git branch | fzf)                # switch branch by picking it
 brew list | fzf                               # search what's installed

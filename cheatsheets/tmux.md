@@ -4,7 +4,7 @@ A terminal multiplexer: inside a single kitty window you get **sessions**, each 
 
 ```
 session "work"
- ├── window 1: editor   -> [ nvim | shell ]   (2 panes)
+ ├── window 1: editor   -> [ micro | shell ]   (2 panes)
  ├── window 2: logs
  └── window 3: git
 ```
@@ -93,7 +93,7 @@ The mouse wheel takes you straight in. From the keyboard:
 
 ```bash
 tmux new -s dotfiles        # create the session
-nvim README.md              # edit in the first pane
+micro README.md             # edit in the first pane
 # P |                       -> pane on the right for a shell
 # P z                       -> zoom into the editor when you need room
 # P c                       -> another window for something long-running

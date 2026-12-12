@@ -1,4 +1,4 @@
-" Minimal Vim setup for when nvim isn't around
+" Minimal setup for plain Vim
 syntax on
 set number
 set mouse=a
