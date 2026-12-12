@@ -11,6 +11,7 @@ set -euo pipefail
 essential=(
   Meslo          # kitty and Powerlevel10k
   JetBrainsMono
+  NerdFontsSymbolsOnly   # kitty's icons
 )
 
 fonts_list=(
@@ -46,6 +47,7 @@ cask_name() {
     JetBrainsMono)   echo font-jetbrains-mono-nerd-font ;;
     LiberationMono)  echo font-liberation-nerd-font ;;
     Meslo)           echo font-meslo-lg-nerd-font ;;
+    NerdFontsSymbolsOnly) echo font-symbols-only-nerd-font ;;
     MPlus)           echo font-mplus-nerd-font ;;
     ProFont)         echo font-profont-nerd-font ;;
     ProggyClean)     echo font-proggy-clean-tt-nerd-font ;;

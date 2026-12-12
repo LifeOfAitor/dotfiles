@@ -54,6 +54,5 @@ cask "kitty"
 # macOS only
 # ----------------------------
 if OS.mac?
-  cask "font-symbols-only-nerd-font"
   cask "orbstack"    # runs docker containers
 end

@@ -48,7 +48,7 @@
 <td width="50%" valign="top">
 
 ### One theme, everywhere
-Catppuccin Frappé in kitty, tmux and yazi, with a Nerd Font so every icon just shows up.
+Catppuccin Frappé in kitty, tmux, yazi and bat, with a Nerd Font so every icon just shows up.
 
 </td>
 <td width="50%" valign="top">
@@ -120,7 +120,7 @@ That's it. Open a new terminal (or run `exec zsh`) and you're home. It asks for 
 | 3 | Installs the **essentials**, only what these configs need, one by one. If one fails, it warns you and carries on |
 | 4 | Installs **kitty** (not on WSL) and builds `mdv` for yazi's Markdown preview |
 | 5 | Installs **Oh My Zsh**, **Powerlevel10k** and the zsh plugins |
-| 6 | Installs the **Nerd Fonts** the configs use, Meslo and JetBrainsMono (not on WSL) |
+| 6 | Installs the **Nerd Fonts** the configs use: Meslo, JetBrainsMono and the symbols font (not on WSL) |
 | 7 | **Symlinks** every config into `$HOME`, backing up what was there to `~/.dotfiles-backup/<date>/` |
 | 8 | Enables the repo's **git hooks**, so each `git pull` re-applies everything, and installs the **yazi** plugins |
 | 9 | Asks for your **git name and email** (saved in `~/.gitconfig.local`) and makes **zsh** your default shell |
@@ -157,7 +157,7 @@ p10k configure                # optional: design your own prompt
 ├── .gitconfig             rebase on pull, gh credentials, includes ~/.gitconfig.local
 ├── .vimrc                 a tiny fallback for plain Vim
 ├── .config/
-│   ├── kitty/             Meslo Nerd Font, blurred translucent background, powerline tabs
+│   ├── kitty/             frosted glass, cursor trail, rounded tabs, iTerm-style splits
 │   ├── tmux/              mouse, easy splits, vi copy mode, Catppuccin status bar
 │   ├── yazi/              only what differs from the defaults, plus four plugins
 │   ├── fastfetch/         system info next to an ASCII bonsai (there's a cat, too)
@@ -193,7 +193,7 @@ The **extras** are up to you. They're in the [`Brewfile`](Brewfile): install one
 | **More yazi previews** | `ffmpeg` for video · `imagemagick` for HEIC, JPEG XL and fonts |
 | **Handy** | `tree` |
 | **Just for fun** | [`cliamp`](https://github.com/bjarneo/cliamp) music in the terminal · [`txoko`](https://github.com/LifeOfAitor/txoko) a bonsai that grows while you work |
-| **macOS apps** | `font-symbols-only-nerd-font` `orbstack` |
+| **macOS apps** | `orbstack` |
 
 </details>
 
@@ -255,7 +255,9 @@ The ones you'll use every day. Each tool has a full guide in [`cheatsheets/`](ch
 | Keys | What they do |
 |---|---|
 | <kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>T</kbd> | New tab |
-| <kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>Enter</kbd> | New split |
+| <kbd>Cmd</kbd> <kbd>D</kbd> · <kbd>Cmd</kbd> <kbd>Shift</kbd> <kbd>D</kbd> | Split right · split below (macOS) |
+| <kbd>Cmd</kbd> <kbd>Alt</kbd> <kbd>arrows</kbd> | Move between splits (macOS) |
+| <kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>Enter</kbd> | New split, on any system |
 | <kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>←</kbd> <kbd>→</kbd> | Previous / next tab |
 | <kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>Z</kbd> <kbd>X</kbd> | Jump between prompts |
 | <kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>G</kbd> | Open the last command's output in a pager |

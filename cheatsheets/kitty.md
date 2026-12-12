@@ -10,17 +10,32 @@ In kitty, a "window" is a split inside a tab.
 
 | Shortcut | Also on macOS | What it does |
 |---|---|---|
-| `Ctrl+Shift+T` | `Cmd+T` | New tab (*mapped in this config*) |
+| `Ctrl+Shift+T` | `Cmd+T` | New tab in the current folder (*this config*) |
 | `Ctrl+Shift+←` / `→` | `Cmd+Shift+[` / `]` | Previous / next tab (*this config*) |
 | `Ctrl+Shift+Q` | `Cmd+W` | Close tab |
 | `Ctrl+Shift+Alt+T` | | Rename tab |
 | `Ctrl+Shift+.` / `,` | | Move tab right / left |
 | | `Cmd+1` ... `Cmd+9` | Go to tab N |
-| `Ctrl+Shift+Enter` | `Cmd+Enter` | New window (split) in the tab (*this config*) |
-| `Ctrl+Shift+W` | | Close window (*this config*) |
-| `Ctrl+Shift+]` / `[` | | Next / previous window |
-| `Ctrl+Shift+L` | | Cycle window layouts |
-| `Ctrl+Shift+R` | | Resize the current window |
+
+The tab bar only shows when there is more than one tab. The `+1` next to a name is how many more splits are inside.
+
+## Splits
+
+They open in the folder you're in, and the ones you're not using are dimmed.
+
+| Shortcut | Also on macOS | What it does |
+|---|---|---|
+| | `Cmd+D` | Split to the right (*this config*) |
+| | `Cmd+Shift+D` | Split below (*this config*) |
+| `Ctrl+Shift+Enter` | `Cmd+Enter` | Split wherever there's more room (*this config*) |
+| | `Cmd+Alt+arrows` | Move between splits, or click (*this config*) |
+| `Ctrl+Shift+]` / `[` | | Next / previous split |
+| | `Cmd+Shift+Enter` | Zoom the current one to the full window, and back (*this config*) |
+| `Ctrl+Shift+W` | | Close the split |
+| `Ctrl+Shift+R` | | Resize |
+| `Ctrl+Shift+L` | | Cycle layouts |
+
+**kitty or tmux?** For splitting the screen, kitty is quicker. tmux wins when something has to keep running after you close the window, or over SSH (see [tmux.md](tmux.md)).
 
 ## Scrolling and output
 
@@ -62,6 +77,6 @@ kitten choose-fonts           # pick a font with a preview
 
 ## This config at a glance
 
-MesloLGLDZ Nerd Font at 12, 0.90 opacity with blur, powerline-style slanted tabs at the bottom, a blinking block cursor, 5000 lines of scrollback, `allow_remote_control yes`, and the Catppuccin Frappé theme in `current-theme.conf`.
+MesloLGLDZ Nerd Font Mono at 12 with icons from Symbols Nerd Font, a 0.86 background with blur, rounded tabs at the bottom, a beam cursor that leaves a trail, a flash instead of a beep, 10000 lines of scrollback, `allow_remote_control yes`, and the Catppuccin Frappé theme in `current-theme.conf`.
 
 Reference: <https://sw.kovidgoyal.net/kitty/overview/> and <https://sw.kovidgoyal.net/kitty/actions/>.

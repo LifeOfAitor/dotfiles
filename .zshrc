@@ -38,6 +38,7 @@ source "$ZSH/oh-my-zsh.sh"
 # Environment
 # ----------------------------
 export EDITOR='nvim'
+export BAT_THEME='Catppuccin Frappe'   # bat, and fzf's previews
 export PATH="$HOME/.local/bin:$PATH"
 
 # ----------------------------
