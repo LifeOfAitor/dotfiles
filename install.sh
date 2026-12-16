@@ -20,7 +20,7 @@ export HOMEBREW_NO_ASK=1
 # Homebrew packages, on every system
 ESSENTIALS=(
   # shell (.zshrc)
-  eza bat fzf zoxide thefuck fastfetch
+  eza bat fzf zoxide fastfetch
   # tools (.gitconfig, tmux, htop)
   git gh tmux htop jq
   # editor and search

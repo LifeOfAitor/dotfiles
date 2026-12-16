@@ -20,7 +20,7 @@ Each one follows the same shape: what it is, how to start, a table of keys and c
 | jq | Read and transform JSON | [jq.md](jq.md) |
 | bat / eza | `cat` with colours / `ls` with icons | [bat-eza.md](bat-eza.md) |
 | gh | GitHub from the terminal | [gh.md](gh.md) |
-| htop / thefuck | Process monitor / fix the last command | [htop-thefuck.md](htop-thefuck.md) |
+| htop | Process monitor | [htop.md](htop.md) |
 | docker | Containers | [docker.md](docker.md) |
 | cliamp | Music in the terminal: YouTube, radio, podcasts, local files | [cliamp.md](cliamp.md) |
 | txoko | A bonsai that grows with your commits, pomodoros and screen time | [txoko.md](txoko.md) |

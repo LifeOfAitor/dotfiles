@@ -25,7 +25,6 @@ LINKS=(
   ".config/micro:.config/micro"
   ".config/htop:.config/htop"
   ".config/fastfetch:.config/fastfetch"
-  ".config/thefuck:.config/thefuck"
   ".config/yazi:.config/yazi"
 )
 
