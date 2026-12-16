@@ -18,9 +18,9 @@ txoko --work                # watch it grow with your real activity
 | Key | What it does |
 |---|---|
 | `+` `-` | Grow / shrink (not with `--work`) |
-| `s` | Next scene: bonsai, island, arch, garden |
+| `s` | Next scene: bonsai, island, arch, car |
 | `e` | Change season: spring → summer → autumn → winter → today's |
-| `n` | Day / night (follows the clock until you press it) |
+| `n` | Day / night (follows the clock until you press it). In `car`, it skips half a day |
 | `r` | Plant another tree (new seed) |
 | `Space` | Pause the animation |
 | `q` | Quit |
@@ -29,9 +29,11 @@ txoko --work                # watch it grow with your real activity
 
 | Command | What it does |
 |---|---|
-| `txoko --scene island` | Start in another scene (`bonsai`, `island`, `arch`, `garden`) |
+| `txoko --scene island` | Start in another scene (`bonsai`, `island`, `arch`, `car`) |
 | `txoko --season winter --sky night` | Force a season and night, whatever the date |
 | `txoko --pomodoro 25 --break 5` | Pomodoro: a new tree blossoms while you focus |
+| `txoko --pomodoro 25 --break 5 --cycle` | The same on repeat, until you quit |
+| `txoko --work --scene car` | A road in Japan: the sun and the moon show how far into today's work you are |
 | `txoko --once --work` | Print the scene once with your stats beside it, fastfetch-style |
 | `txoko status` | One line for tmux or your prompt: `🍂 77% · 2d` |
 | `txoko stats` | Growth, today's commits, focus, active time and streak |
@@ -52,6 +54,8 @@ Flags that work almost everywhere: `--scene`, `--season`, `--sky day|night`, `--
 | One hour at the computer (with the daemon) | 1 |
 
 Points halve every two weeks: take a few days off and the tree thins out, but it never dies.
+
+The `car` scene is different: it only counts today. The sun rises every morning, sets at 4 points, and the night ends at 8.
 
 Heads-up: repos with their own `core.hooksPath` (like this one, which uses `.githooks`) skip the global hook. Bring their commits in with `txoko import ~/dotfiles`.
 
