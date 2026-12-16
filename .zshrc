@@ -49,9 +49,6 @@ export PATH="$HOME/.local/bin:$PATH"
 # eza instead of ls (the system one is still there: `command ls`)
 command -v eza >/dev/null && alias ls="eza -a --group-directories-first --icons"
 
-# thefuck: type `fuck` after a typo
-command -v thefuck >/dev/null && eval "$(thefuck --alias)"
-
 # fzf: Ctrl+R history, Ctrl+T files, `**` + Tab completion
 if command -v fzf >/dev/null; then
   source <(fzf --zsh)

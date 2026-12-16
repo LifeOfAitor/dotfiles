@@ -152,7 +152,7 @@ p10k configure                # optional: design your own prompt
 
 ```text
 ~/dotfiles
-├── .zshrc                 zsh + Oh My Zsh + p10k, fzf, zoxide, eza, thefuck, the `y` function
+├── .zshrc                 zsh + Oh My Zsh + p10k, fzf, zoxide, eza, the `y` function
 ├── .p10k.zsh              Powerlevel10k prompt
 ├── .gitconfig             rebase on pull, gh credentials, includes ~/.gitconfig.local
 ├── .vimrc                 a tiny fallback for plain Vim
@@ -162,8 +162,7 @@ p10k configure                # optional: design your own prompt
 │   ├── yazi/              only what differs from the defaults, plus four plugins
 │   ├── micro/             an easy editor, with its shortcuts always on screen
 │   ├── fastfetch/         system info next to an ASCII bonsai (there's a cat, too)
-│   ├── htop/              process monitor layout
-│   └── thefuck/           settings for `fuck`
+│   └── htop/              process monitor layout
 ├── install.sh             the one command: essentials, configs and fonts
 ├── Brewfile               the full list, optional extras included
 ├── scripts/
@@ -183,7 +182,7 @@ p10k configure                # optional: design your own prompt
 
 | Category | Packages |
 |---|---|
-| **Shell & terminal** | `eza` `bat` `fzf` `zoxide` `thefuck` `fastfetch` `tmux` `htop` `kitty` |
+| **Shell & terminal** | `eza` `bat` `fzf` `zoxide` `fastfetch` `tmux` `htop` `kitty` |
 | **Development** | `git` `gh` `micro` `ripgrep` `fd` `jq` |
 | **yazi + previews** | `yazi` `poppler` `resvg` `sevenzip` `rust` |
 
@@ -213,7 +212,6 @@ The ones you'll use every day. Each tool has a full guide in [`cheatsheets/`](ch
 | <kbd>Ctrl</kbd> + <kbd>T</kbd> | Fuzzy-pick files and paste their paths |
 | `z proj` · `zi` | Jump to a folder you've visited before |
 | `y` | Open yazi; quit, and your shell stays where you were |
-| `fuck` | Fix the command you just mistyped |
 | `cheat` · `cheat tmux` | Open the cheatsheet index · a tool's cheatsheet |
 
 <details>
@@ -283,7 +281,7 @@ The ones you'll use every day. Each tool has a full guide in [`cheatsheets/`](ch
 [jq](cheatsheets/jq.md) ·
 [bat & eza](cheatsheets/bat-eza.md) ·
 [gh](cheatsheets/gh.md) ·
-[htop & thefuck](cheatsheets/htop-thefuck.md) ·
+[htop](cheatsheets/htop.md) ·
 [docker](cheatsheets/docker.md) ·
 [cliamp](cheatsheets/cliamp.md) ·
 [txoko](cheatsheets/txoko.md)
