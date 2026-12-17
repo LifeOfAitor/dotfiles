@@ -29,7 +29,7 @@ export DOTFILES="${DOTFILES:-$HOME/dotfiles}"
 # ----------------------------
 export ZSH="$HOME/.oh-my-zsh"
 ZSH_THEME="powerlevel10k/powerlevel10k"
-plugins=(git zsh-autosuggestions zsh-syntax-highlighting fast-syntax-highlighting zsh-autocomplete)
+plugins=(git zsh-autosuggestions fast-syntax-highlighting zsh-autocomplete)
 source "$ZSH/oh-my-zsh.sh"
 
 [[ -f ~/.p10k.zsh ]] && source ~/.p10k.zsh

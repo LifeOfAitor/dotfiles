@@ -151,7 +151,6 @@ install_zsh() {
   echo "==> zsh theme and plugins"
   clone_if_missing https://github.com/romkatv/powerlevel10k.git                  "$ZSH_CUSTOM/themes/powerlevel10k"
   clone_if_missing https://github.com/zsh-users/zsh-autosuggestions              "$ZSH_CUSTOM/plugins/zsh-autosuggestions"
-  clone_if_missing https://github.com/zsh-users/zsh-syntax-highlighting          "$ZSH_CUSTOM/plugins/zsh-syntax-highlighting"
   clone_if_missing https://github.com/zdharma-continuum/fast-syntax-highlighting "$ZSH_CUSTOM/plugins/fast-syntax-highlighting"
   clone_if_missing https://github.com/marlonrichert/zsh-autocomplete             "$ZSH_CUSTOM/plugins/zsh-autocomplete"
 }

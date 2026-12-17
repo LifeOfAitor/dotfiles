@@ -27,7 +27,7 @@ Each one follows the same shape: what it is, how to start, a table of keys and c
 
 ## Work on their own (nothing to learn)
 
-- **zsh-autosuggestions**, **zsh-syntax-highlighting**, **Powerlevel10k**: you see them as you type.
+- **zsh-autosuggestions**, **fast-syntax-highlighting**, **Powerlevel10k**: you see them as you type.
 - **tree**: `tree` or `tree -L 2` (or `ls -T`).
 - **fastfetch**: system info next to an ASCII bonsai, shown when a terminal opens.
 - **git**: the usual (its aliases are in [zsh.md](zsh.md)).
