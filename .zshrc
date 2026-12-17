@@ -11,9 +11,38 @@ if ! command -v brew >/dev/null; then
   unset b
 fi
 
-# fastfetch on startup (outside tmux, before the p10k instant prompt)
+# fastfetch on startup (outside tmux, before the p10k instant prompt), with a
+# big bonsai, a small one or none, depending on the room (the prompt takes 3 lines)
+function bonsai() {
+  if (( COLUMNS >= 46 && LINES >= 16 )); then
+    fastfetch
+  elif (( COLUMNS >= 30 && LINES >= 9 )); then
+    fastfetch -c ~/.config/fastfetch/small.jsonc
+  elif (( LINES >= 9 )); then
+    fastfetch -c ~/.config/fastfetch/small.jsonc --logo none
+  fi
+}
 if [[ -o interactive ]] && [[ -z "$TMUX" ]] && command -v fastfetch >/dev/null; then
-  fastfetch
+  bonsai
+  # Splitting the window changes the room: redraw until the first command runs
+  function TRAPWINCH() {
+    zle || return 0
+    zle -I
+    print -n '\e[H\e[J'
+    bonsai
+  }
+  # In short windows p10k uses an extra line on startup, which cuts off the top
+  function _bonsai_start() {
+    add-zle-hook-widget -d line-init _bonsai_start
+    (( LINES < 12 )) && TRAPWINCH
+  }
+  function _bonsai_stop() {
+    unfunction TRAPWINCH
+    add-zsh-hook -d preexec _bonsai_stop
+  }
+  autoload -Uz add-zsh-hook add-zle-hook-widget
+  add-zle-hook-widget line-init _bonsai_start
+  add-zsh-hook preexec _bonsai_stop
 fi
 
 # Powerlevel10k instant prompt

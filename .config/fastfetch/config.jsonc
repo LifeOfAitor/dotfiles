@@ -29,33 +29,21 @@
     }
   },
 
+  // Short lines, so they fit in a split too
   "modules": [
-    {
-      "type": "title",
-      "fqdn": false,
-      "color": { "user": "1;38;5;218", "at": "38;5;248", "host": "1;38;5;218" }
-    },
-    { "type": "custom", "format": "{#38;5;103}─────────────────────────────" },
-    { "type": "os", "key": "• OS", "keyColor": "1;38;5;173" },
-    { "type": "host", "key": "• Host", "keyColor": "1;38;5;137" },
-    { "type": "kernel", "key": "• Kernel", "keyColor": "1;38;5;150" },
-    { "type": "uptime", "key": "• Uptime", "keyColor": "1;38;5;114" },
-    { "type": "packages", "key": "• Pkgs", "keyColor": "1;38;5;65" },
-    { "type": "shell", "key": "• Shell", "keyColor": "1;38;5;173" },
-    { "type": "terminal", "key": "• Term", "keyColor": "1;38;5;137" },
-    { "type": "cpu", "key": "• CPU", "keyColor": "1;38;5;150" },
-    { "type": "gpu", "key": "• GPU", "keyColor": "1;38;5;114" },
-    { "type": "memory", "key": "• Memory", "keyColor": "1;38;5;65" },
+    { "type": "title", "format": "{user-name-colored}", "color": { "user": "1;38;5;218" } },
+    { "type": "os", "key": "• OS", "keyColor": "1;38;5;173", "format": "{name} {version-id}" },
+    { "type": "uptime", "key": "• Up", "keyColor": "1;38;5;114", "format": "{days}d {hours}h {minutes}m" },
+    { "type": "packages", "key": "• Pkgs", "keyColor": "1;38;5;65", "format": "{all}" },
+    { "type": "shell", "key": "• Shell", "keyColor": "1;38;5;173", "format": "{pretty-name} {version}" },
+    { "type": "memory", "key": "• Mem", "keyColor": "1;38;5;150", "format": "{percentage}" },
     // The disk your files are on: the Data volume on macOS, / on Linux
     {
       "type": "command",
       "key": "• Disk",
-      "keyColor": "1;38;5;173",
-      "text": "(df -h /System/Volumes/Data 2>/dev/null || df -h /) | awk 'NR==2{print $3\" / \"$2\" (\"$5\")\"}'"
+      "keyColor": "1;38;5;137",
+      "text": "(df -h /System/Volumes/Data 2>/dev/null || df -h /) | awk 'NR==2{print $5}'"
     },
-    { "type": "battery", "key": "• Battery", "keyColor": "1;38;5;137" },
-    { "type": "custom", "format": "{#38;5;103}─────────────────────────────" },
-    "break",
-    "colors"
+    { "type": "battery", "key": "• Bat", "keyColor": "1;38;5;114", "format": "{capacity}" }
   ]
 }

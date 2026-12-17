@@ -17,6 +17,7 @@ DRY_RUN=0
 # ----------------------------
 LINKS=(
   ".zshrc:.zshrc"
+  ".hushlogin:.hushlogin"
   ".p10k.zsh:.p10k.zsh"
   ".gitconfig:.gitconfig"
   ".vimrc:.vimrc"
