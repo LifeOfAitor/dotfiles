@@ -156,12 +156,13 @@ p10k configure                # optional: design your own prompt
 ├── .p10k.zsh              Powerlevel10k prompt
 ├── .gitconfig             rebase on pull, gh credentials, includes ~/.gitconfig.local
 ├── .vimrc                 a tiny fallback for plain Vim
+├── .hushlogin             an empty file that hides "Last login"
 ├── .config/
 │   ├── kitty/             frosted glass, cursor trail, rounded tabs, iTerm-style splits
 │   ├── tmux/              mouse, easy splits, vi copy mode, Catppuccin status bar
 │   ├── yazi/              only what differs from the defaults, plus four plugins
 │   ├── micro/             an easy editor, with its shortcuts always on screen
-│   ├── fastfetch/         system info next to an ASCII bonsai (there's a cat, too)
+│   ├── fastfetch/         system info next to an ASCII bonsai that fits the window
 │   └── htop/              process monitor layout
 ├── install.sh             the one command: essentials, configs and fonts
 ├── Brewfile               the full list, optional extras included
@@ -322,7 +323,7 @@ Anything that belongs to one machine lives in files that git ignores, so your se
 | The kitty theme | `kitten themes`. For tmux and yazi, edit the colours in `.config/tmux/tmux.conf` and `.config/yazi/theme.toml` |
 | The prompt | `p10k configure` |
 | The font | `font_family` in `.config/kitty/kitty.conf`, plus `./scripts/install-nerd-fonts.sh` for 50+ Nerd Fonts |
-| The ASCII bonsai | `.config/fastfetch/bonsai.txt`. Prefer a cat? `config.jsonc`, next to it, tells you how to switch |
+| The ASCII bonsai | `.config/fastfetch/bonsai.txt`, and `bonsai-small.txt` for small splits. Prefer a cat? `config.jsonc`, next to it, tells you how to switch |
 | What gets installed | `ESSENTIALS` and `CASKS`, at the top of `install.sh` |
 
 <details>

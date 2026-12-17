@@ -1,6 +1,6 @@
 # zsh
 
-zsh with Oh My Zsh and the Powerlevel10k prompt. Plugins: `git`, `zsh-autosuggestions`, `zsh-syntax-highlighting`, `fast-syntax-highlighting` and `zsh-autocomplete`.
+zsh with Oh My Zsh and the Powerlevel10k prompt. Plugins: `git`, `zsh-autosuggestions`, `fast-syntax-highlighting` and `zsh-autocomplete`.
 
 ## Aliases and functions
 
