@@ -170,6 +170,8 @@ p10k configure                # optional: design your own prompt
 │   ├── link.sh            symlinks with backups (and a dry-run mode)
 │   ├── update_dotfiles.sh `pushdf`
 │   └── install-nerd-fonts.sh
+├── tests/                 `link_test.sh` tries link.sh in a temporary home
+├── .github/workflows/     CI: lints the scripts, tests the symlinks, looks for secrets
 ├── windows-terminal/      Catppuccin theme and font steps for WSL
 ├── .githooks/             re-apply the dotfiles after every pull
 └── cheatsheets/           a one-page guide for every tool
