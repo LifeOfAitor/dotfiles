@@ -1,0 +1,57 @@
+# CI: checks every pull request, and main after a merge.
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+# It can only read the repo
+permissions:
+  contents: read
+
+jobs:
+  scripts:
+    name: Scripts
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Lint the bash scripts
+        run: |
+          git grep -lE '^#!.*bash' -- install.sh scripts tests .githooks | xargs shellcheck --severity=warning
+
+      - name: Check the zsh syntax
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq zsh
+          zsh -n .zshrc
+          zsh -n scripts/update_dotfiles.sh
+
+      - name: Run link.sh in an empty HOME
+        run: tests/link_test.sh
+
+  secrets:
+    name: Secrets
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      VERSION: 8.30.1
+      SHA256: 551f6fc83ea457d62a0d98237cbad105af8d557003051f41f3e7ca7b3f2470eb
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      - name: Download gitleaks
+        run: |
+          curl -fsSL -o "$RUNNER_TEMP/gitleaks.tar.gz" "https://github.com/gitleaks/gitleaks/releases/download/v${VERSION}/gitleaks_${VERSION}_linux_x64.tar.gz"
+          echo "$SHA256  $RUNNER_TEMP/gitleaks.tar.gz" | sha256sum --check
+          tar -xzf "$RUNNER_TEMP/gitleaks.tar.gz" -C "$RUNNER_TEMP" gitleaks
+
+      - name: Scan the files
+        run: '"$RUNNER_TEMP/gitleaks" dir . --redact'
+
+      # A key that was added and then deleted would still be in the history
+      - name: Scan the history
+        run: '"$RUNNER_TEMP/gitleaks" git . --redact'
