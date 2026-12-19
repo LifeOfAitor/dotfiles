@@ -24,7 +24,7 @@ function bonsai() {
 }
 if [[ -o interactive ]] && [[ -z "$TMUX" ]] && command -v fastfetch >/dev/null; then
   bonsai
-  # Splitting the window changes the room: redraw until the first command runs
+  # Splitting the window changes the room: redraw until you start typing
   function TRAPWINCH() {
     zle || return 0
     zle -I
@@ -37,7 +37,8 @@ if [[ -o interactive ]] && [[ -z "$TMUX" ]] && command -v fastfetch >/dev/null; 
     (( LINES < 12 )) && TRAPWINCH
   }
   function _bonsai_stop() {
-    unfunction TRAPWINCH
+    # zsh-autocomplete clears all traps when it completes, so it may be gone already
+    (( $+functions[TRAPWINCH] )) && unfunction TRAPWINCH
     add-zsh-hook -d preexec _bonsai_stop
   }
   autoload -Uz add-zsh-hook add-zle-hook-widget
